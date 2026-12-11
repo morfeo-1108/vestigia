@@ -1,4 +1,6 @@
-# Ecosistema forense asistido por agentes
+# Vestigia — ecosistema forense asistido por agentes
+
+> El perito decide.
 
 Un orquestador coordina agentes especializados que ejecutan herramientas forenses
 validadas sobre copias de solo lectura. El perito aprueba cada paso critico (puertas

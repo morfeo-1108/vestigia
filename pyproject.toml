@@ -1,5 +1,5 @@
 [project]
-name = "ecosistema-forense"
+name = "vestigia"
 version = "0.3.0"
 description = "Ecosistema forense asistido por agentes, con el perito como unica autoridad de decision"
 requires-python = ">=3.12"
