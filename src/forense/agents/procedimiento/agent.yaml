@@ -1,0 +1,17 @@
+nombre: procedimiento
+titulo: "Procedimiento y custodia"
+modulos_chfi: "1, 2"
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+  - "Abrir caso y registrar objeto de la pericia"
+  - "Checklist de escena y orden de volatilidad (RFC 3227)"
+  - "Generar formularios de cadena de custodia"
+herramientas: []
+referencias:
+  - "plantillas ISO/IEC 27037"
+  - "NIST SP 800-86"
+reglas:
+  - "Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo"
+  - "Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo"
+  - "No emite conclusiones; propone hallazgos para la aprobacion A4 del perito"

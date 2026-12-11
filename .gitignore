@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# La evidencia y los casos NUNCA van al repositorio
+casos/*
+!casos/.gitkeep
+*.E01
+*.dd
+*.raw
+*.mem
+.env

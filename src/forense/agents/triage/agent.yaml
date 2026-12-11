@@ -1,0 +1,23 @@
+nombre: triage
+titulo: Triage paralelo
+modulos_chfi: transversal
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+- Buscar pistas durante la adquisicion, en la misma pasada del hash (motor interno core/triage.py)
+- Analizar en paralelo imagenes ya adquiridas
+- Aplicar reglas YARA y Sigma
+- Extraer en bloque correos, URL, tarjetas y direcciones cripto
+- Ordenar particiones y regiones por prioridad para el resto de agentes
+herramientas:
+- yara
+- sigma-cli
+- bulk-extractor
+- hayabusa
+referencias:
+- 'motor interno: core/triage.py'
+reglas:
+- Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo
+- Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo
+- No emite conclusiones; propone hallazgos para la aprobacion A4 del perito
+- Sus resultados son pistas para priorizar, nunca hallazgos

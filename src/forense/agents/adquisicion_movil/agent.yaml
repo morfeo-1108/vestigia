@@ -1,0 +1,23 @@
+nombre: adquisicion_movil
+titulo: Adquisicion de moviles
+modulos_chfi: '14'
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+- Extraccion logica de Android con el equipo desbloqueado (adb)
+- Respaldo y extraccion logica de iOS con el equipo desbloqueado y emparejado (libimobiledevice)
+- Deteccion de spyware e indicadores de compromiso (MVT)
+- Registrar modelo, IMEI, version del sistema, estado de bloqueo y metodo usado
+- Aislar el equipo de la red antes y durante la extraccion
+herramientas:
+- adb
+- libimobiledevice
+- mvt
+referencias:
+- Cellebrite UFED u otra suite comercial para extraccion fisica (uso externo del perito)
+reglas:
+- Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo
+- Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo
+- No emite conclusiones; propone hallazgos para la aprobacion A4 del perito
+- Requiere el equipo desbloqueado por su titular o por orden de autoridad; no evade bloqueos
+- Usa el ejecutor de adquisicion y requiere la puerta A3

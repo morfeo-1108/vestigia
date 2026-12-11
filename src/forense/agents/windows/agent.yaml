@@ -1,0 +1,22 @@
+nombre: windows
+titulo: Windows
+modulos_chfi: '6'
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+- 'Registro: hives, USB, UserAssist, ShellBags'
+- LNK, Jump Lists, Prefetch, Amcache, Shimcache, SRUM
+- Event logs, papelera, VSS
+- Navegadores y metadatos
+- 'OneDrive Files On-Demand: distinguir archivos locales de marcadores que solo estan en la nube'
+- Artefactos propios de Windows 11
+herramientas:
+- zimmerman-tools
+- regripper
+- hayabusa
+- chainsaw
+referencias: []
+reglas:
+- Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo
+- Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo
+- No emite conclusiones; propone hallazgos para la aprobacion A4 del perito

@@ -1,0 +1,18 @@
+nombre: correo_redes
+titulo: "Correo y redes sociales"
+modulos_chfi: "13"
+estado: por_construir
+requiere_adquisicion_remota: true
+tareas:
+  - "Cabeceras, SPF, DKIM, DMARC"
+  - "PST, OST, MBOX, EML"
+  - "Preservacion de publicaciones y OSINT"
+herramientas:
+  - libpff
+  - maltego
+referencias: []
+reglas:
+  - "Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo"
+  - "Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo"
+  - "No emite conclusiones; propone hallazgos para la aprobacion A4 del perito"
+  - "Los datos externos entran solo por la etapa de adquisicion remota; el analisis corre sin red"

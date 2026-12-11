@@ -1,0 +1,16 @@
+nombre: linea_tiempo
+titulo: "Linea de tiempo (transversal)"
+modulos_chfi: "todos"
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+  - "Linea de tiempo unificada entre fuentes"
+  - "Marcar contradicciones y huecos"
+herramientas:
+  - plaso
+  - timesketch
+referencias: []
+reglas:
+  - "Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo"
+  - "Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo"
+  - "No emite conclusiones; propone hallazgos para la aprobacion A4 del perito"

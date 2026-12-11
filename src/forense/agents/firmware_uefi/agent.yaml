@@ -1,0 +1,23 @@
+nombre: firmware_uefi
+titulo: Firmware y UEFI
+modulos_chfi: '15'
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+- Volcar la memoria SPI flash de la placa base
+- Extraer y listar modulos DXE y PE del firmware
+- Comparar contra el firmware original del fabricante y detectar modulos anadidos o modificados
+- Revisar variables NVRAM y configuracion de Secure Boot
+- Analizar firmware de perifericos e IoT
+herramientas:
+- flashrom
+- chipsec
+- uefitool
+- uefi-firmware-parser
+- binwalk
+referencias: []
+reglas:
+- Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo
+- Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo
+- No emite conclusiones; propone hallazgos para la aprobacion A4 del perito
+- El volcado de firmware usa el ejecutor de adquisicion y requiere la puerta A3

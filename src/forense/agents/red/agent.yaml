@@ -1,0 +1,20 @@
+nombre: red
+titulo: "Red"
+modulos_chfi: "8, 11"
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+  - "Analisis de PCAP y flujos"
+  - "Alertas IDS y logs de firewall"
+  - "Correlacion temporal (NTP)"
+  - "Deteccion de uso de Tor"
+herramientas:
+  - zeek
+  - suricata
+  - tshark
+  - networkminer
+referencias: []
+reglas:
+  - "Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo"
+  - "Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo"
+  - "No emite conclusiones; propone hallazgos para la aprobacion A4 del perito"

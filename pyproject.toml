@@ -1,0 +1,23 @@
+[project]
+name = "ecosistema-forense"
+version = "0.3.0"
+description = "Ecosistema forense asistido por agentes, con el perito como unica autoridad de decision"
+requires-python = ">=3.12"
+dependencies = ["pydantic>=2.6,<3", "PyYAML>=6,<7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+forense = ["agents/*/agent.yaml", "agents/README.md", "orchestrator/README.md", "console/README.md"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

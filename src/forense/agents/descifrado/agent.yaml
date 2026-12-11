@@ -1,0 +1,27 @@
+nombre: descifrado
+titulo: Acceso a datos cifrados
+modulos_chfi: '5'
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+- Buscar claves de BitLocker, FileVault, LUKS y VeraCrypt en volcados de RAM, hiberfil y pagefile
+- 'Localizar claves de recuperacion en la evidencia: archivos, cuentas, impresos, respaldos'
+- Construir diccionarios a partir de la propia evidencia para recuperar contrasenas
+- Montar en solo lectura los volumenes una vez obtenida la clave
+- Documentar cuando el acceso no es posible y por que
+herramientas:
+- volatility3
+- hashcat
+- john
+- dislocker
+- libbde
+- libfvde
+- cryptsetup
+- apfs-fuse
+referencias: []
+reglas:
+- Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo
+- Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo
+- No emite conclusiones; propone hallazgos para la aprobacion A4 del perito
+- Solo sobre evidencia con autorizacion legal o consentimiento del titular
+- Si no hay clave ni forma legitima de obtenerla, se documenta el limite; no se inventa acceso

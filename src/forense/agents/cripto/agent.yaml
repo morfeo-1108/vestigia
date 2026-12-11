@@ -1,0 +1,16 @@
+nombre: cripto
+titulo: "Cripto (transversal)"
+modulos_chfi: "especialidad"
+estado: por_construir
+requiere_adquisicion_remota: true
+tareas:
+  - "Rastreo de transacciones en cadenas publicas"
+  - "Identificar patrones de lavado, mixers y bridges"
+herramientas:
+  - block-explorer
+referencias: []
+reglas:
+  - "Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo"
+  - "Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo"
+  - "No emite conclusiones; propone hallazgos para la aprobacion A4 del perito"
+  - "Los datos externos entran solo por la etapa de adquisicion remota; el analisis corre sin red"

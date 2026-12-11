@@ -1,0 +1,18 @@
+nombre: requerimientos
+titulo: Requerimientos a terceros
+modulos_chfi: 1, 2
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+- Redactar borradores de solicitudes a exchanges para identificar al titular de una direccion
+- Redactar borradores de solicitudes de preservacion y entrega a proveedores de nube, correo y redes sociales
+- Redactar borradores de solicitudes de registros a operadores de telefonia
+- Llevar el control de plazos y respuestas, e ingresar lo recibido a la boveda como evidencia
+herramientas: []
+referencias:
+- plantillas de requerimiento (por definir con un abogado)
+reglas:
+- Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo
+- Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo
+- No emite conclusiones; propone hallazgos para la aprobacion A4 del perito
+- 'Solo redacta borradores: la solicitud la tramita el abogado o la autoridad competente'

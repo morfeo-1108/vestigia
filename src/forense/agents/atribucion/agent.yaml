@@ -1,0 +1,17 @@
+nombre: atribucion
+titulo: Apoyo a la atribucion
+modulos_chfi: transversal
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+- 'Reunir indicios de quien usaba el equipo: inicios de sesion, desbloqueos biometricos, cuentas personales activas'
+- 'Cruzar horarios de actividad con otras fuentes: control de acceso, camaras, ubicacion del movil, turnos'
+- Senalar si varias personas compartian la cuenta o el equipo
+- Separar lo que prueba la evidencia digital de lo que requiere otro medio de prueba
+herramientas: []
+referencias: []
+reglas:
+- Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo
+- Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo
+- No emite conclusiones; propone hallazgos para la aprobacion A4 del perito
+- 'Nunca afirma quien estaba al teclado: presenta indicios y sus limites'

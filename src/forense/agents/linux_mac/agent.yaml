@@ -1,0 +1,20 @@
+nombre: linux_mac
+titulo: Linux y Mac
+modulos_chfi: '7'
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+- Logs, historial de shell, SSH
+- 'Persistencia: cron, systemd'
+- 'Mac: plist, FSEvents, Unified Logs, KnowledgeC'
+- 'iCloud: caches locales y estado de la Proteccion Avanzada de Datos'
+- Artefactos propios de macOS en Apple Silicon
+herramientas:
+- sleuthkit
+- mac-apt
+- apollo
+referencias: []
+reglas:
+- Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo
+- Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo
+- No emite conclusiones; propone hallazgos para la aprobacion A4 del perito

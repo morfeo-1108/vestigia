@@ -1,0 +1,26 @@
+nombre: adquisicion
+titulo: Adquisicion
+modulos_chfi: '4'
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+- Imagen fisica o logica de discos
+- Captura de RAM
+- Verificacion de hashes y registro de parametros
+- Detectar cifrado activo (BitLocker, FileVault, LUKS) antes de apagar y adquirir en vivo el volumen montado
+- 'Mac con Apple Silicon o chip T2: adquisicion logica con el equipo desbloqueado (no admite imagen fisica descifrada)'
+- Detectar SSD con TRIM y priorizar la adquisicion inmediata
+- Triage en la misma pasada de la imagen (motor interno core/triage.py)
+herramientas:
+- dc3dd
+- ewfacquire
+- guymager
+- ftk-imager
+- lime
+- dumpit
+referencias: []
+reglas:
+- Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo
+- Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo
+- No emite conclusiones; propone hallazgos para la aprobacion A4 del perito
+- Usa el ejecutor de adquisicion y requiere la puerta A3

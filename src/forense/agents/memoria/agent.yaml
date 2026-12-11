@@ -1,0 +1,19 @@
+nombre: memoria
+titulo: Memoria
+modulos_chfi: 6, 7, 9, 11
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+- Procesos, conexiones, DLL, handles
+- Inyeccion de codigo y malware en memoria
+- Claves de cifrado y artefactos de Tor en RAM
+- 'Perfiles y simbolos para ARM64: Linux en ARM y macOS en Apple Silicon'
+- Detectar VBS y Credential Guard activos y documentar que secretos quedan fuera del volcado
+herramientas:
+- volatility3
+- memprocfs
+referencias: []
+reglas:
+- Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo
+- Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo
+- No emite conclusiones; propone hallazgos para la aprobacion A4 del perito

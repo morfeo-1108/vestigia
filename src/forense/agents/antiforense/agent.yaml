@@ -1,0 +1,21 @@
+nombre: antiforense
+titulo: "Antiforense"
+modulos_chfi: "5"
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+  - "Timestomping ($SI vs. $FN)"
+  - "Rastros de borrado seguro y limpieza de logs"
+  - "ADS, particiones ocultas, esteganografia"
+  - "Volumenes cifrados y contrasenas"
+herramientas:
+  - zimmerman-tools
+  - zsteg
+  - stegdetect
+  - hashcat
+  - john
+referencias: []
+reglas:
+  - "Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo"
+  - "Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo"
+  - "No emite conclusiones; propone hallazgos para la aprobacion A4 del perito"

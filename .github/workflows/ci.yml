@@ -1,0 +1,28 @@
+# Sin probar en GitHub: revisar al subir el repositorio.
+name: ci
+on: [push, pull_request]
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --require-hashes -r requirements/dev.lock
+      - run: pip install --no-deps -e .
+      - run: python -m compileall -q src tests
+      - run: pytest -q
+  paquete:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install build
+      - run: python -m build --wheel
+      - run: |
+          python -m venv /tmp/limpio
+          /tmp/limpio/bin/pip install dist/*.whl
+          cd /tmp && /tmp/limpio/bin/python -c "from forense.agents.manifests import load_manifests as l; assert len(l()) == 23"

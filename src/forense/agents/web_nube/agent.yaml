@@ -1,0 +1,18 @@
+nombre: web_nube
+titulo: "Web y nube"
+modulos_chfi: "10, 12"
+estado: por_construir
+requiere_adquisicion_remota: true
+tareas:
+  - "Logs de Apache, IIS, Nginx; deteccion de SQLi, XSS, webshells"
+  - "AWS CloudTrail, Azure, Google Cloud"
+  - "Docker y Kubernetes"
+herramientas:
+  - plaso
+  - cloud-cli
+referencias: []
+reglas:
+  - "Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo"
+  - "Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo"
+  - "No emite conclusiones; propone hallazgos para la aprobacion A4 del perito"
+  - "Los datos externos entran solo por la etapa de adquisicion remota; el analisis corre sin red"

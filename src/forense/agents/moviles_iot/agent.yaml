@@ -1,0 +1,19 @@
+nombre: moviles_iot
+titulo: "Moviles e IoT"
+modulos_chfi: "14, 15"
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+  - "Android e iOS: SQLite, WhatsApp, ubicaciones"
+  - "SIM y registros de operador"
+  - "Firmware de dispositivos IoT"
+herramientas:
+  - aleapp
+  - ileapp
+  - andriller
+  - binwalk
+referencias: []
+reglas:
+  - "Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo"
+  - "Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo"
+  - "No emite conclusiones; propone hallazgos para la aprobacion A4 del perito"

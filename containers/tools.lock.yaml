@@ -1,0 +1,372 @@
+# Catalogo canonico de herramientas. Resolucion cerrada (src/forense/core/catalog.py).
+# Version e imagen por digest son obligatorias siempre. Sin informe de validacion solo
+# corren con FORENSE_MODO=desarrollo y quedan marcadas como herramienta-sin-validar.
+# No inventar digests: se llenan con el valor real al construir o descargar la imagen.
+# tipo: contenedor (analisis) | adquisicion | sandbox | remota | servicio
+herramientas:
+  - nombre: adb
+    tipo: adquisicion
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: aleapp
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: andriller
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: apfs-fuse
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: apollo
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: binwalk
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: block-explorer
+    tipo: remota
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: bulk-extractor
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: cape
+    tipo: sandbox
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: chainsaw
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: chipsec
+    tipo: adquisicion
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: cloud-cli
+    tipo: remota
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: container-explorer
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: crictl
+    tipo: remota
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: cryptsetup
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: dc3dd
+    tipo: adquisicion
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: dislocker
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: dive
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: docker-explorer
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: dumpit
+    tipo: adquisicion
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: etcdctl
+    tipo: remota
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: ewfacquire
+    tipo: adquisicion
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: flashrom
+    tipo: adquisicion
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: foremost
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: ftk-imager
+    tipo: adquisicion
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: ghidra
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: guymager
+    tipo: adquisicion
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: hashcat
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: hayabusa
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: ileapp
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: john
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: kubectl
+    tipo: remota
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: libbde
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: libfvde
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: libimobiledevice
+    tipo: adquisicion
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: libpff
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: lime
+    tipo: adquisicion
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: mac-apt
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: maltego
+    tipo: remota
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: memprocfs
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: mvt
+    tipo: adquisicion
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: networkminer
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: oletools
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: pdfid
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: photorec
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: plaso
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: regripper
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: scalpel
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: sigma-cli
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: sleuthkit
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: stegdetect
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: suricata
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: timesketch
+    tipo: servicio
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: tshark
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: uefi-firmware-parser
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: uefitool
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: volatility3
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: yara
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: zeek
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: zimmerman-tools
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""
+  - nombre: zsteg
+    tipo: contenedor
+    version: ""
+    imagen: ""
+    validada: false
+    informe_validacion: ""

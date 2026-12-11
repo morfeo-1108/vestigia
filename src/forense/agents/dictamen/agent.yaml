@@ -1,0 +1,17 @@
+nombre: dictamen
+titulo: "Dictamen (transversal)"
+modulos_chfi: "1, 2"
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+  - "Borrador del informe con metodologia y versiones"
+  - "Cada afirmacion enlazada a un hallazgo aprobado en A4"
+  - "Anexos: bitacora, custodia, hashes"
+herramientas: []
+referencias:
+  - "plantillas de dictamen"
+reglas:
+  - "Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo"
+  - "Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo"
+  - "No emite conclusiones; propone hallazgos para la aprobacion A4 del perito"
+  - "No incluye ningun hallazgo sin aprobacion A4; el perito firma en A5"

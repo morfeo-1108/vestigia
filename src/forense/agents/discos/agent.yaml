@@ -1,0 +1,20 @@
+nombre: discos
+titulo: "Discos y sistemas de archivos"
+modulos_chfi: "3"
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+  - "Tablas de particiones (MBR/GPT), HPA/DCO"
+  - "MFT, inodos, journaling"
+  - "Slack space, firmas de archivo, file carving"
+herramientas:
+  - sleuthkit
+  - photorec
+  - foremost
+  - scalpel
+referencias:
+  - "Autopsy (interfaz grafica, uso manual del perito)"
+reglas:
+  - "Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo"
+  - "Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo"
+  - "No emite conclusiones; propone hallazgos para la aprobacion A4 del perito"

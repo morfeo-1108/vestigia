@@ -1,0 +1,19 @@
+nombre: verificacion
+titulo: Verificacion determinista
+modulos_chfi: transversal
+estado: por_construir
+requiere_adquisicion_remota: false
+tareas:
+- Comprobar que cada IP, hash, ruta, fecha, correo, URL o direccion citada existe literalmente en la salida cruda
+- Marcar como NO RESPALDADO lo que no aparezca y mostrarselo al perito antes de A4
+- Repetir la comprobacion sobre el dictamen completo antes de A5
+- Senalar afirmaciones sin ningun dato verificable
+herramientas: []
+referencias:
+- 'motor interno: core/verification.py (sin IA)'
+reglas:
+- Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo
+- Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo
+- No emite conclusiones; propone hallazgos para la aprobacion A4 del perito
+- 'No usa ningun modelo: es busqueda literal por bytes'
+- Un dato no respaldado bloquea su inclusion en el dictamen

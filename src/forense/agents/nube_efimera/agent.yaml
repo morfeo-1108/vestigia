@@ -1,0 +1,26 @@
+nombre: nube_efimera
+titulo: Nube efimera y Kubernetes
+modulos_chfi: '12'
+estado: por_construir
+requiere_adquisicion_remota: true
+tareas:
+- 'Capturar el estado de un cluster activo: pods, eventos, configuracion, secretos referenciados'
+- Instantanea de etcd
+- Capturar contenedores en ejecucion y sus sistemas de archivos antes de que se destruyan
+- Analizar imagenes de contenedor capa por capa
+- Analizar logs de auditoria de Kubernetes
+- 'Ordenar la captura por volatilidad: primero lo que desaparece al escalar'
+herramientas:
+- kubectl
+- etcdctl
+- crictl
+- docker-explorer
+- container-explorer
+- dive
+referencias: []
+reglas:
+- Solo ejecuta herramientas resueltas por el catalogo y a traves de un ejecutor del nucleo
+- Todo hallazgo referencia la ejecucion y el archivo de salida que lo produjo
+- No emite conclusiones; propone hallazgos para la aprobacion A4 del perito
+- La captura en caliente entra por la etapa de adquisicion remota, con credenciales de solo lectura aprobadas en A2
+- El analisis corre sin red sobre lo capturado

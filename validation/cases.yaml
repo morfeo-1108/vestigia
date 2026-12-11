@@ -1,0 +1,8 @@
+# Casos de validacion. Completar con imagenes de referencia y resultados esperados reales.
+casos:
+  - id: tsk-particiones-001
+    herramienta: sleuthkit
+    argv: ["mmls", "/evidence/0"]
+    imagen_referencia: ""        # ruta local a la imagen de referencia
+    sha256_referencia: ""
+    resultado_esperado: ""       # archivo con la salida esperada
