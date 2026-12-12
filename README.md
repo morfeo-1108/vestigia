@@ -1,5 +1,8 @@
 # Vestigia — ecosistema forense asistido por agentes
 
+**Qué es:** ecosistema forense asistido por agentes. Un orquestador coordina agentes que ejecutan herramientas forenses validadas sobre evidencia en solo lectura, con bitácora encadenada por hash y cinco puertas de aprobación. La IA no genera hallazgos; el perito es la única autoridad.
+
+
 > El perito decide.
 
 Un orquestador coordina agentes especializados que ejecutan herramientas forenses
